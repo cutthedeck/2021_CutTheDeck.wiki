@@ -27,4 +27,4 @@ Should time permit, additional goals for the first version include:
 
 Our primary concern is that we have been put on a waitlist for HelioHost, which is thus far the ideal hosting service as it costs nothing. We are still currently evaluating other hosting services incase HelioHost does not pan out. Another potential pitfall as we have yet to settle on a multiplayer API, nor do we have any experience implementing. An omnipresent issue is team communication which was discovered to be an issue in the previously taken agile course. Detecting when ruleset conditions are met as to ensure the game stays true to the real-world version. Designing AI opponents to compete against my serve to be challenging. Implementing real-time chat, and most other multiplayer real-time interactions. If we are unable to implement multiplayer, we are still confident that we will deliver an entertaining single player experience.
 
-Team Initials: AM
+Team Initials: AM, CS
