@@ -16,4 +16,4 @@
 
 9. We will deal with non participation by reminding people of their roles.
 
-Team initials: AM, CS
+Team initials: AM, CS, FG
