@@ -6,9 +6,9 @@ Three Things We Did Well
 
 Three Things We Would Like To Improve
 
-1. Make certain the website is cohesive
-2. Make website more adaptive
-3. No other improvements that the team could envision at this time
+1. Make certain the website is cohesive by matching themes
+2. Make website more adaptive by changing css dependent on screen size
+3. Adding an additional game, by choosing a game that can be included with the short duration remaining in the course.
 
 Upcoming Sprint
 Website adaptivity, and cohesion. Also, polishing edges. Database Integration and Security Audit. Along with producing one final game.
