@@ -25,8 +25,9 @@ Identify three ways we could improve the security of our product:
         There is some risk of cross site scripting when the user enters their name for chat. By adding a small piece
 of code any HTML that is attempted to be injected can be stripped from the input. In addition, since a database will
 be implemented, there is a risk of SQL injection. No personal information should be stored in the database, so no
-valuable data is at risk of being stolen. Other than those two weak points, the website should be secure from any
-obvious attacks.
+valuable data is at risk of being stolen. Team members should test the site often as well to ensure there is no
+suspicious non-intended events that could be occurring due to malicious activity. Other than the above stated weak
+points, the website should be secure from any obvious attacks.
 
 
                                                          References
